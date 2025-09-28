@@ -1,0 +1,35 @@
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+config.local.*
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+tmp/
+
+# Logs
+*.log
+logs/
+
+# Personal notes and drafts
+notes.md
+draft.md
+scratch.*
+personal/
+
+# Local overrides
+local.*
+*.local
